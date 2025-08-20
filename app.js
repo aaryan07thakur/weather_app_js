@@ -34,6 +34,8 @@ async function checkweather(city) {
 
         }else if(data.weather[0].main=="Mist"){
             WeatherIcon.src="images/mist.png";
+        }else if(data.weather[0].main=="Snow"){
+            WeatherIcon.src="images/snow.png";
         }
         //hide gare ko displaie  bolck ma rakhe ko yes le garda information display hun x
         document.querySelector(".weather").style.display="block";
